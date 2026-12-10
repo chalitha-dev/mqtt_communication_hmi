@@ -74,17 +74,6 @@ Basic Auth over plain http is not encrypted, so only use it on the trusted facto
 Everything is kept in memory (last 500 messages, 50 disconnects, 200 log lines) and cleared on restart.
 Payloads and API bodies longer than 8192 characters are stored truncated and marked as such.
 
-## Tests
-
-```
-npm test
-```
-
-Starts a mock API (answers 201, then 500, then times out) and the bridge on test ports
-(MQTT 18830, HTTP 18080), connects as a fake HMI `HMI_panel_1` and checks every message, reply and endpoint.
-The mock API can also be run alone: `npm run mock-api` (port 3999), then start the bridge with
-`API_URL=http://127.0.0.1:3999/api/v1/deffect/torepair`.
-
 ## Firewall
 
 Allow inbound TCP **1883** (MQTT, from the HMIs) and **8080** (inspector, from browsers) on the server.

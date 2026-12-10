@@ -4,9 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "test": "node test/run-tests.js",
-    "mock-api": "node test/mock-api.js"
+    "start": "node index.js"
   },
   "keywords": [],
   "type": "commonjs",
